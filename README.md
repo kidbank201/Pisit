@@ -1,6 +1,6 @@
 # 🛡️ Security Governance
 
-International Computer Security Day — [Your Name]
+International Computer Security Day — [Pisit Pakawaparkpoom]
 
 ---
 
