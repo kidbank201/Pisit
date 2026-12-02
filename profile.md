@@ -1,28 +1,36 @@
+# 👋 Hi, My Name is Pisit Pakawaparkpoom
 
-# 👋 ยินดีต้อนรับสู่เว็บไซต์ส่วนตัวของฉัน
+Welcome to my GitHub profile!
 
-## พิสิษฐ์ ภควาภาคภูมิ (Pisit Pakawaparkpoom)
-
-⚙️ Backend Development
-
-ยินดีต้อนรับเข้าสู่เว็บไซต์ส่วนตัวของฉัน เว็บไซต์นี้จัดทำขึ้นเพื่อแนะนำประวัติส่วนตัว
+⚙️ Backend Developer
 
 ---
 
-## ✨ เลือกดูข้อมูลที่ต้องการ
+### 👨‍💻 About Me
 
-### 👤 ประวัติส่วนตัว (My Profile)
+Computer Science student interested in * **Backend Development**
 
-ทำความรู้จักกับฉันเพิ่มเติม ทั้งประวัติส่วนตัว ทักษะด้านการเขียนโปรแกรม ความสนใจในการพัฒนาเว็บไซต์
+I enjoy learning new technologies and improving my programming skills through real-world projects
+---
 
-**→ [ดูประวัติส่วนตัว](./profile)**
+### 🧠 Skills
+
+⚙️ **Backend**
+- API Development
+- REST API
+- Database Fundamentals
+- Server-side Development
+
+💻 **Programming**
+- JavaScript
+---
+
+### 🛠 Tools
+
+- VS Code
+- Git & GitHub
+- Postman
 
 ---
 
-### 📚 งานที่ได้รับมอบหมาย (My Works)
-
-งานที่ได้รับมอบหมายและผลงาน
-
-**→ [ดูผลงานทั้งหมด](./Security_Governance)**
-
----
+⭐ Thanks for visiting my profile!
