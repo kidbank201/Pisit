@@ -1,5 +1,7 @@
 # 👋 Hi, My Name is Pisit Pakawaparkpoom
 
+![profile](./img/IMG_3243.jpg)
+
 Welcome to my GitHub profile!
 
 ⚙️ Backend Developer
